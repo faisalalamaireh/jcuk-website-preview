@@ -35,13 +35,13 @@
 
 <section class="section"><div class="wrap">
   <div class="acc-list">
-    <details class="acc" id="who" open>
+    <details class="acc" name="about-acc" id="who">
       <summary><span>من نحن</span><span class="acc-icon" aria-hidden="true"></span></summary>
       <div class="acc-body prose">
 <p>تأسست الجالية الأردنية في المملكة المتحدة لخدمة أبناء الجالية الأردنية في مجموعة واسعة من المجالات، ولتعزيز حضورهم الثقافي والاجتماعي والمهني داخل المجتمع البريطاني. وفي إطار مرحلة التأسيس، تم تشكيل مجلس تأسيسي مكوّن من تسعة أعضاء لقيادة المرحلة الانتقالية. ويتمثل دور المجلس التأسيسي في وضع الأسس التنظيمية والإدارية اللازمة لعقد أول جمعية عمومية للأعضاء.</p>
       </div>
     </details>
-    <details class="acc" id="vision">
+    <details class="acc" name="about-acc" id="vision">
       <summary><span>الرؤية والقيم</span><span class="acc-icon" aria-hidden="true"></span></summary>
       <div class="acc-body prose">
 <h3 class="acc-sub">الرؤية</h3>
@@ -50,7 +50,7 @@
 <p>النزاهة، والشمول، والمساءلة، والخدمة، واحترام التنوع.</p>
       </div>
     </details>
-    <details class="acc" id="objectives">
+    <details class="acc" name="about-acc" id="objectives">
       <summary><span>الأهداف</span><span class="acc-icon" aria-hidden="true"></span></summary>
       <div class="acc-body prose">
 <ul>
@@ -64,7 +64,7 @@
     </ul>
       </div>
     </details>
-    <details class="acc" id="programmes">
+    <details class="acc" name="about-acc" id="programmes">
       <summary><span>البرامج والمبادرات والخدمات المجتمعية</span><span class="acc-icon" aria-hidden="true"></span></summary>
       <div class="acc-body prose">
 <p>تؤكد الجالية الأردنية في المملكة المتحدة أنها ستطلق مشروعات ومبادرات وخدمات تهدف إلى تعزيز رفاه أبناء الجالية ودعم شركائها والمجموعات المرتبطة بها، وتشمل:</p>
@@ -85,7 +85,7 @@
     <p>وسيتم إطلاق هذه المبادرات بصورة تدريجية، وستكون متاحة لأعضاء الجالية والشركاء والمجموعات المرتبطة بها.</p>
       </div>
     </details>
-    <details class="acc" id="role">
+    <details class="acc" name="about-acc" id="role">
       <summary><span>دور المجلس التأسيسي</span><span class="acc-icon" aria-hidden="true"></span></summary>
       <div class="acc-body prose">
 <p>يتولى المجلس التأسيسي المسؤوليات التالية:</p>
@@ -99,7 +99,7 @@
     </ul>
       </div>
     </details>
-    <details class="acc" id="council">
+    <details class="acc" name="about-acc" id="council">
       <summary><span>أعضاء المجلس التأسيسي</span><span class="acc-icon" aria-hidden="true"></span></summary>
       <div class="acc-body prose">
 <div class="people">
@@ -128,6 +128,7 @@
 </div>
 </section>
 <script>(function(){function o(){var h=location.hash.slice(1);if(!h)return;var d=document.getElementById(h);if(d&&d.tagName==='DETAILS'){d.open=true;setTimeout(function(){d.scrollIntoView({block:'start'});},30);}}o();addEventListener('hashchange',o);})();</script>
+<script>(function(){var d=[].slice.call(document.querySelectorAll('details.acc'));d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open){d.forEach(function(y){if(y!==x)y.open=false;});}});});})();</script>
 </main>
 <footer class="site-footer"><div class="wrap">
   <div class="foot-grid">
