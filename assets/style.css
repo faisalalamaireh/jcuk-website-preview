@@ -1210,3 +1210,10 @@ html[dir="rtl"] .site-header { background: linear-gradient(255deg, #f8f4ea 0 var
   .site-header .drop-menu a { font-size: .95rem; opacity: .85; }
 }
 @media (max-width: 1060px) { .site-header .nav { background: #14233c !important; } }
+
+/* =================== Paper grain over the whole page =================== */
+body::after {
+  content: ""; position: fixed; inset: 0; z-index: 100; pointer-events: none;
+  background: url("grain.svg") repeat; background-size: 220px 220px;
+  opacity: .16; mix-blend-mode: multiply;
+}
