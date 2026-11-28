@@ -1251,3 +1251,6 @@ body::after {
               radial-gradient(circle, rgba(92, 70, 38, .35) 0.7px, transparent 1.2px) 3px 3px / 6px 6px;
   opacity: .5; mix-blend-mode: multiply;
 }
+
+/* Grain removed */
+body::after { content: none !important; display: none !important; background: none !important; }
