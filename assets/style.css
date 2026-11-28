@@ -1178,3 +1178,13 @@ html[dir="rtl"] .nr-row.is-active a { box-shadow: inset -4px 0 0 var(--gold); }
 
 /* Header logo directly on the navy (light-text version, no cream card) */
 .brand img.brand-full { background: none; border-radius: 0; padding: 0; }
+
+/* =================== Header: split — cream behind the logo, navy behind the menu =================== */
+.site-header {
+  --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 270px);
+  background: linear-gradient(105deg, #f8f4ea 0 var(--split), #6e521c var(--split) calc(var(--split) + 5px), #14233c calc(var(--split) + 5px)) !important;
+}
+html[dir="rtl"] .site-header { background: linear-gradient(255deg, #f8f4ea 0 var(--split), #6e521c var(--split) calc(var(--split) + 5px), #14233c calc(var(--split) + 5px)) !important; }
+.site-header .nav { background: transparent; }
+@media (max-width: 1100px) { .site-header { --split: calc(20px + 220px); } }
+@media (max-width: 760px) { .site-header { --split: calc(20px + 175px); } }
