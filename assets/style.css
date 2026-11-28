@@ -1198,7 +1198,7 @@ html[dir="rtl"] .site-header { background: linear-gradient(255deg, #f8f4ea 0 var
     box-shadow: 0 18px 40px -18px rgba(20, 35, 60, .45); display: grid; gap: 2px;
     opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .15s ease, transform .15s ease, visibility .15s; z-index: 40; }
   .drop-menu::before { content: ""; position: absolute; inset: -14px 0 auto 0; height: 14px; }
-  .nav-drop:hover .drop-menu, .nav-drop:focus-within .drop-menu { opacity: 1; visibility: visible; transform: none; }
+  .nav-drop:hover .drop-menu, .nav-drop:has(:focus-visible) .drop-menu { opacity: 1; visibility: visible; transform: none; }
   .site-header .drop-menu a { color: #14233c !important; padding: 10px 14px; border-radius: 8px; font-size: .98rem; white-space: nowrap; }
   .site-header .drop-menu a:hover { background: #efe7d7 !important; }
 }
