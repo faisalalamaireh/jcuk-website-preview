@@ -1147,3 +1147,31 @@ html[dir="rtl"] .nr-row.is-active a { box-shadow: inset -4px 0 0 var(--gold); }
 :root { --gold: #6e521c; }
 .charter-frame { border: 1.5px solid #6e521c; outline: 1.5px solid #6e521c; }
 .nr-stage { border-color: #6e521c; outline-color: #6e521c; }
+
+/* =================== About: dropdown sections =================== */
+.acc-list { display: grid; gap: 14px; max-width: 980px; }
+.acc { border: 1px solid #d9ccb2; border-radius: 12px; background: #fbf8f1; overflow: hidden; scroll-margin-top: 120px; }
+.acc[open] { border-color: var(--gold); box-shadow: 0 10px 30px -18px rgba(20, 35, 60, .35); }
+.acc summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 22px 26px; font-family: var(--display); font-weight: 700; font-size: clamp(1.25rem, 1.05rem + .7vw, 1.6rem); color: var(--ink); font-variation-settings: "opsz" 11; }
+.acc summary::-webkit-details-marker { display: none; }
+.acc summary:hover { background: #f3ecdf; }
+.acc[open] summary { background: #14233c; color: #f8f4ea; }
+.acc-icon { flex: none; width: 34px; height: 34px; border-radius: 999px; border: 1.5px solid currentColor; position: relative; }
+.acc-icon::before, .acc-icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; background: currentColor; transform: translate(-50%, -50%); transition: transform .2s ease; }
+.acc-icon::after { transform: translate(-50%, -50%) rotate(90deg); }
+.acc[open] .acc-icon::after { transform: translate(-50%, -50%) rotate(0deg); }
+.acc-body { padding: 24px 26px 28px; }
+.acc-body > * + * { margin-top: 14px; }
+.acc-body .acc-sub { font-family: var(--display); font-size: 1.2rem; font-weight: 700; color: var(--ink); margin-top: 18px; }
+.acc-body .acc-sub:first-child { margin-top: 0; }
+.acc-body .people { margin-top: 0; }
+@media (max-width: 760px) { .acc summary { padding: 18px; } .acc-body { padding: 18px 18px 22px; } }
+
+/* =================== Home: no photo behind the top section; Petra–London photo in "Two homes" =================== */
+.charter::before, .charter::after { display: none; content: none; }
+.charter-frame { background: var(--paper); }
+.two-homes-photo { margin: 0; border: 1.5px solid var(--gold); outline: 1.5px solid var(--gold); outline-offset: 6px; border-radius: 4px; overflow: hidden; box-shadow: 0 24px 50px -30px rgba(20, 35, 60, .45); }
+.two-homes-photo img { display: block; width: 100%; height: auto; }
+/* Inner page pictures: the photo halves */
+.head-art { mix-blend-mode: normal; }
