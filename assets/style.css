@@ -1175,3 +1175,6 @@ html[dir="rtl"] .nr-row.is-active a { box-shadow: inset -4px 0 0 var(--gold); }
 .two-homes-photo img { display: block; width: 100%; height: auto; }
 /* Inner page pictures: the photo halves */
 .head-art { mix-blend-mode: normal; }
+
+/* Header logo directly on the navy (light-text version, no cream card) */
+.brand img.brand-full { background: none; border-radius: 0; padding: 0; }
