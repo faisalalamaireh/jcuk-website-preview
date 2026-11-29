@@ -1297,9 +1297,4 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .topbar a { color: #e9e2d2 !important; }
 .topbar a:hover { color: #fff !important; }
 
-/* Logo sits further left on wide screens */
-@media (min-width: 1300px) {
-  .brand { margin-inline-start: -56px; }
-  .site-header { --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 194px); }
-}
 .form-card-end { margin: 40px 0 0; }
