@@ -1254,3 +1254,18 @@ body::after {
 
 /* Grain removed */
 body::after { content: none !important; display: none !important; background: none !important; }
+
+/* Straight vertical divider in the header */
+.site-header { background: linear-gradient(90deg, #f8f4ea 0 var(--split), #6e521c var(--split) calc(var(--split) + 4px), #14233c calc(var(--split) + 4px)) !important; }
+html[dir="rtl"] .site-header { background: linear-gradient(270deg, #f8f4ea 0 var(--split), #6e521c var(--split) calc(var(--split) + 4px), #14233c calc(var(--split) + 4px)) !important; }
+.site-header { --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 250px); }
+@media (max-width: 1100px) { .site-header { --split: calc(20px + 205px); } }
+@media (max-width: 760px) { .site-header { --split: calc(20px + 165px); } }
+
+/* =================== Section tabs under page heads (Membership pages) =================== */
+.sub-tabs { border-bottom: 1px solid var(--rule); background: var(--paper); }
+.sub-tabs .wrap { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 14px; }
+.sub-tabs a { text-decoration: none; color: var(--ink); padding: 8px 16px; border: 1px solid #d9ccb2; border-radius: 999px; font-size: .95rem; background: #fbf8f1; }
+.sub-tabs a:hover { border-color: var(--gold); }
+.sub-tabs a[aria-current="page"] { background: #14233c; color: #f8f4ea; border-color: #14233c; font-weight: 600; }
+@media (max-width: 760px) { .sub-tabs .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .sub-tabs a { flex: none; } }
