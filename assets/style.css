@@ -1281,3 +1281,13 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .rules-sign { font-weight: 600; color: var(--ink); }
 @media (max-width: 760px) { .rules { margin-inline: 0; } .rules li { padding: 14px 14px 14px 50px; } html[dir="rtl"] .rules li { padding: 14px 50px 14px 14px; } .rules li::before { inset-inline-start: 12px; top: 14px; } }
 .prose .rules { padding-inline-start: 0; }
+
+/* =================== Election page =================== */
+.form-card { background: #14233c; color: #f8f4ea; border-radius: 12px; padding: 26px 28px; margin-bottom: 36px; }
+.form-card h2 { color: #f8f4ea; margin: 0 0 8px; }
+.form-card p { color: #dfe6f0 !important; }
+.form-card .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.form-card .btn-primary { background: #f8f4ea; color: #14233c; border-color: #f8f4ea; }
+.form-card .btn-ghost { color: #f8f4ea; border-color: rgba(248, 244, 234, .7); background: transparent; }
+.rules-plain li { padding-block: 14px; }
+.rules-plain li::before { top: 13px; }
