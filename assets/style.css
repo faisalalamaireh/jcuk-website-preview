@@ -1298,3 +1298,11 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .topbar a:hover { color: #fff !important; }
 
 .form-card-end { margin: 40px 0 0; }
+
+/* More room between the logo and the gold line */
+.site-header { --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 330px); }
+@media (max-width: 1100px) { .site-header { --split: calc(20px + 260px); } }
+@media (max-width: 760px) { .site-header { --split: calc(20px + 200px); } }
+.site-header { --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 300px); }
+@media (max-width: 1100px) { .site-header { --split: calc(20px + 260px); } }
+@media (max-width: 760px) { .site-header { --split: calc(20px + 200px); } }
