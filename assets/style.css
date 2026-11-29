@@ -1269,3 +1269,15 @@ html[dir="rtl"] .site-header { background: linear-gradient(270deg, #f8f4ea 0 var
 .sub-tabs a:hover { border-color: var(--gold); }
 .sub-tabs a[aria-current="page"] { background: #14233c; color: #f8f4ea; border-color: #14233c; font-weight: 600; }
 @media (max-width: 760px) { .sub-tabs .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .sub-tabs a { flex: none; } }
+
+/* =================== WhatsApp rules list =================== */
+.rules { list-style: none; counter-reset: rule; padding: 0; margin: 18px 0 0; display: grid; gap: 12px; }
+.rules li { counter-increment: rule; position: relative; background: #fbf8f1; border: 1px solid #d9ccb2; border-radius: 10px; padding: 16px 18px 16px 64px; }
+html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
+.rules li::before { content: counter(rule); position: absolute; inset-inline-start: 18px; top: 16px; width: 30px; height: 30px; border-radius: 999px; background: #14233c; color: #f8f4ea; font-weight: 700; font-size: .9rem; display: grid; place-items: center; }
+.rules h3 { font-family: var(--display); font-size: 1.12rem; font-weight: 700; margin: 3px 0 6px; }
+.rules p { margin: 0; }
+.rules-close { margin-top: 22px; }
+.rules-sign { font-weight: 600; color: var(--ink); }
+@media (max-width: 760px) { .rules { margin-inline: 0; } .rules li { padding: 14px 14px 14px 50px; } html[dir="rtl"] .rules li { padding: 14px 50px 14px 14px; } .rules li::before { inset-inline-start: 12px; top: 14px; } }
+.prose .rules { padding-inline-start: 0; }
