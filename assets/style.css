@@ -1306,3 +1306,28 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .site-header { --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 300px); }
 @media (max-width: 1100px) { .site-header { --split: calc(20px + 260px); } }
 @media (max-width: 760px) { .site-header { --split: calc(20px + 200px); } }
+
+/* =================== Top strip: phone and email only, with icons =================== */
+.topbar .wrap { justify-content: flex-end; }
+.topbar .contact { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.topbar .contact a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+.tb-ico { width: 16px; height: 16px; fill: currentColor; flex: none; }
+.tb-sep { width: 1px; height: 16px; background: rgba(233, 226, 210, .35); }
+@media (max-width: 640px) { .topbar .wrap { justify-content: center; } .topbar .contact { gap: 12px; font-size: .85rem; } .tb-sep { display: none; } }
+/* Phones: keep the contact links visible in the top strip */
+@media (max-width: 640px) { .topbar .wrap > span.contact { display: flex !important; } }
+/* Bigger header logo, with the gold line moved to keep its space */
+.brand img.brand-full { height: 160px; }
+.site-header { --split: calc(max(20px, (100vw - var(--wrap)) / 2) + 335px); }
+@media (max-width: 1100px) { .brand img.brand-full { height: 124px; } .site-header { --split: calc(20px + 260px); } }
+@media (max-width: 760px) { .brand img.brand-full { height: 96px; } .site-header { --split: calc(20px + 205px); } }
+/* Tighter menu so it clears the gold line next to the bigger logo */
+@media (min-width: 1061px) {
+  .site-header .nav { gap: 0; padding: 5px 5px 5px 10px; }
+  [dir="rtl"] .site-header .nav { padding: 5px 10px 5px 5px; }
+  .site-header .nav a, .drop-toggle { padding: 9px 10px; font-size: .94rem; }
+  .site-header .nav a.btn { margin-inline-start: 6px; padding: 9px 16px; }
+}
+@media (min-width: 1061px) and (max-width: 1340px) { .site-header .nav a, .drop-toggle { padding: 9px 8px; font-size: .9rem; } }
+/* Phones: contact strip on one line */
+@media (max-width: 520px) { .topbar .tb-lbl { display: none; } .topbar .contact { flex-wrap: nowrap; gap: 16px; } }
