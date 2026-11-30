@@ -1331,3 +1331,8 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 @media (min-width: 1061px) and (max-width: 1340px) { .site-header .nav a, .drop-toggle { padding: 9px 8px; font-size: .9rem; } }
 /* Phones: contact strip on one line */
 @media (max-width: 520px) { .topbar .tb-lbl { display: none; } .topbar .contact { flex-wrap: nowrap; gap: 16px; } }
+/* Election: nomination form box in the side column */
+.form-card-side { margin: 0 0 20px; padding: 22px; }
+.form-card-side h2 { font-size: 1.35rem; }
+.form-card-side .actions { flex-direction: column; }
+.form-card-side .btn { width: 100%; justify-content: center; text-align: center; }
