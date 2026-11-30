@@ -1336,3 +1336,9 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .form-card-side h2 { font-size: 1.35rem; }
 .form-card-side .actions { flex-direction: column; }
 .form-card-side .btn { width: 100%; justify-content: center; text-align: center; }
+/* Election: the form box in the side column, styled like the full-width version */
+@media (min-width: 901px) { .election-body { grid-template-columns: minmax(0, 1fr) 380px; gap: 56px; } }
+.form-card-aside { margin: 0 0 20px; padding: 26px 28px; }
+.form-card-aside h2 { font-size: clamp(1.6rem, 1.3rem + 1vw, 2rem); }
+.form-card-aside .actions { flex-direction: column; align-items: flex-start; gap: 12px; }
+.form-card-aside .btn { white-space: nowrap; }
