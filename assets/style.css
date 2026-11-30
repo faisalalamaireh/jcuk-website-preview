@@ -1343,3 +1343,6 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .form-card-aside .actions { flex-direction: column; align-items: flex-start; gap: 12px; }
 .form-card-aside .btn { white-space: nowrap; }
 .form-card-top { margin: 0 0 40px; }
+/* Election: wide nomination form box on the right */
+@media (min-width: 901px) { .election-wide { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); gap: 48px; } }
+.form-card-right { margin: 0 0 20px; }
