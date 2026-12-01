@@ -1346,3 +1346,7 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 /* Election: wide nomination form box on the right */
 @media (min-width: 901px) { .election-wide { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); gap: 48px; } }
 .form-card-right { margin: 0 0 20px; }
+
+/* Footer: same full logo with the flags as the header */
+.foot-brand img.foot-logo { width: 260px; max-width: 100%; height: auto; background: none; border-radius: 0; padding: 0; mix-blend-mode: normal; }
+@media (max-width: 760px) { .foot-brand img.foot-logo { width: 220px; } }
