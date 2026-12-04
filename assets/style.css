@@ -1379,3 +1379,16 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
   .with-plate .register dd { display: none; }
   .with-plate .register > div { padding-block: 8px; }
 }
+/* Symbols photos: tilt on scroll like the membership card, zoom on hover like the galleries */
+.heritage-grid { perspective: 1200px; }
+.heritage-photo { --tilt: 0deg; --dir: 1; transform: rotateX(var(--tilt)) rotateY(calc(var(--tilt) * -0.6 * var(--dir))); transition: transform .2s ease-out; }
+.heritage-photo:nth-of-type(2) { --dir: -1; }
+.heritage-photo .ph { display: block; overflow: hidden; }
+.heritage-photo img { transition: transform .6s cubic-bezier(.16, 1, .3, 1); }
+.heritage-photo:hover img { transform: scale(1.05); }
+@media (prefers-reduced-motion: reduce) { .heritage-photo, .heritage-photo img { transform: none !important; transition: none; } }
+.heritage-photo .ph { border: 1px solid var(--rule); box-shadow: 0 0 0 6px #fff, 0 0 0 7px #c9a14a, 0 24px 40px -28px rgba(20, 35, 60, .5); }
+.heritage-photo .ph img { border: 0; box-shadow: none; }
+@media (max-width: 700px) { .heritage-photo .ph { box-shadow: 0 0 0 4px #fff, 0 0 0 5px #c9a14a; } }
+html .heritage-grid > .heritage-photo.heritage-photo { transform: rotateX(var(--tilt)) rotateY(calc(var(--tilt) * -0.6 * var(--dir))); transition: transform .2s ease-out, opacity .7s cubic-bezier(.16, 1, .3, 1); }
+@media (prefers-reduced-motion: reduce) { html .heritage-grid > .heritage-photo.heritage-photo { transform: none; } }
