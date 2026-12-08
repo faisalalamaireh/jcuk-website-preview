@@ -1382,3 +1382,8 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .nr-vtext .nr-meta span:not(.cat) { color: var(--ink-soft); font-size: .8rem; }
 .nr-vlink { justify-self: start; font-weight: 600; color: var(--teal); text-decoration: underline; }
 @media (max-width: 520px) { .nr-vcard { grid-template-columns: 1fr; } .nr-vcard .video-frame { width: min(260px, 100%); margin-inline: auto; } }
+
+/* Small circled TM at the top right of the logo (header and footer); stays on the right in Arabic too */
+.tm-wrap { position: relative; display: inline-block; line-height: 0; vertical-align: middle; }
+.tm-mark { position: absolute; left: calc(100% + 2px); top: 16%; width: 6%; min-width: 11px; height: auto; color: #14233c; pointer-events: none; }
+.foot-brand .tm-wrap { display: block; width: max-content; max-width: 100%; }
