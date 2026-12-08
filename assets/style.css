@@ -1387,3 +1387,16 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .tm-wrap { position: relative; display: inline-block; line-height: 0; vertical-align: middle; }
 .tm-mark { position: absolute; left: calc(100% + 2px); top: 16%; width: 6%; min-width: 11px; height: auto; color: #14233c; pointer-events: none; }
 .foot-brand .tm-wrap { display: block; width: max-content; max-width: 100%; }
+/* News: the video row opens a playable panel on the left */
+.vthumb { position: relative; display: block; }
+.vthumb img { object-position: 50% 30%; }
+.vplay { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; pointer-events: none; }
+.vplay svg { width: 34%; max-width: 30px; aspect-ratio: 1; padding: 6px; border-radius: 50%; background: rgba(12, 24, 44, .72); box-shadow: 0 0 0 2px rgba(255,255,255,.85); }
+.nr-vrow .nr-vtag { margin-bottom: 2px; }
+.nr-meta .vsrc { color: var(--ink-soft); font-size: .8rem; }
+.stage-video .stage-visual { display: grid; place-items: center; padding: 18px 0 6px; background: radial-gradient(70% 60% at 50% 40%, #1d3157, var(--navy-band)); }
+.stage-video .sv-frame { display: block; height: 100%; aspect-ratio: 9 / 16; max-width: 100%; border-radius: 10px; overflow: hidden; outline: 1.5px solid var(--gold); outline-offset: 4px; background: #0c182c; }
+.stage-video .sv-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+.stage-video .stage-cap .vsrc { color: #d7e3ea; }
+.stage-video .stage-visual > .sv-frame { width: auto; height: 100%; }
+.video-embed#video { scroll-margin-top: 150px; }
