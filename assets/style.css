@@ -1361,3 +1361,15 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
   .with-plate .register dd { display: none; }
   .with-plate .register > div { padding-block: 8px; }
 }
+
+/* Facebook reel embedded in a news story (vertical video) */
+.video-embed { margin: 32px auto; width: min(360px, 100%); }
+.video-frame { position: relative; aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; background: #0c182c; box-shadow: 0 24px 50px -30px rgba(20, 35, 60, .55); outline: 1.5px solid var(--gold); outline-offset: 5px; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-embed figcaption { margin-top: 14px; text-align: center; font-size: .85rem; color: var(--ink-soft); }
+/* News page: the reel beside the In pictures mosaic */
+.pictures-grid { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 8px 24px; align-items: start; }
+.nr-video { margin: 0; width: 100%; }
+.nr-pictures .nr-video figcaption { color: rgba(255, 255, 255, .75); }
+.nr-pictures .nr-video figcaption a { color: #fff; text-decoration: underline; }
+@media (max-width: 900px) { .pictures-grid { grid-template-columns: 1fr; } .nr-video { width: min(320px, 100%); margin: 0 auto 20px; } }
