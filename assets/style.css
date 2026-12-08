@@ -1373,3 +1373,12 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .nr-pictures .nr-video figcaption { color: rgba(255, 255, 255, .75); }
 .nr-pictures .nr-video figcaption a { color: #fff; text-decoration: underline; }
 @media (max-width: 900px) { .pictures-grid { grid-template-columns: 1fr; } .nr-video { width: min(320px, 100%); margin: 0 auto 20px; } }
+/* News list: video card (shows under All and Events) */
+.nr-vrow { list-style: none; }
+.nr-vcard { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 18px; align-items: start; padding: 16px; border: 1px solid #d9ccb2; border-radius: 10px; background: #fbf8f1; }
+.nr-vcard .video-frame { outline-offset: 3px; border-radius: 8px; }
+.nr-vtext { display: grid; gap: 7px; align-content: start; }
+.nr-vtag { justify-self: start; font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--ink); border-radius: 999px; padding: 3px 10px; }
+.nr-vtext .nr-meta span:not(.cat) { color: var(--ink-soft); font-size: .8rem; }
+.nr-vlink { justify-self: start; font-weight: 600; color: var(--teal); text-decoration: underline; }
+@media (max-width: 520px) { .nr-vcard { grid-template-columns: 1fr; } .nr-vcard .video-frame { width: min(260px, 100%); margin-inline: auto; } }
