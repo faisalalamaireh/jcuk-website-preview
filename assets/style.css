@@ -1400,3 +1400,8 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 .stage-video .stage-cap .vsrc { color: #d7e3ea; }
 .stage-video .stage-visual > .sv-frame { width: auto; height: 100%; }
 .video-embed#video { scroll-margin-top: 150px; }
+/* Video panel: video fills the panel height, title sits beside it */
+.stage-item.stage-video { grid-template-columns: auto minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); align-items: center; }
+.stage-video .stage-visual { height: 100%; padding: 18px; padding-inline-end: 6px; box-sizing: border-box; }
+.stage-video .stage-cap { background: none; padding: 18px clamp(16px, 2vw, 26px) 18px 14px; align-self: end; }
+.stage-video .stage-title { font-size: clamp(1.25rem, 1rem + .8vw, 1.7rem); }
