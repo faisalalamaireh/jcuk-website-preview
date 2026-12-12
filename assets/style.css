@@ -1420,4 +1420,4 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 @media (max-width: 700px) { .video-box .lb-close { inset-inline-start: auto; inset-inline-end: 8px; top: 8px; } }
 .video-box[open] { position: fixed; inset: 0; margin: auto; height: fit-content; width: fit-content; }
 /* TM moved to the bottom-right tip of the UK flag, level with the baseline of "IN THE UK" */
-.tm-mark { left: 91.5%; top: auto; bottom: 10.4%; width: 6%; min-width: 10px; }
+.tm-mark { left: 94.5%; top: auto; bottom: 10.4%; width: 6%; min-width: 10px; }
