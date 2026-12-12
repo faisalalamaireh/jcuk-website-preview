@@ -1422,4 +1422,4 @@ html[dir="rtl"] .rules li { padding: 16px 64px 16px 18px; }
 /* TM moved to the bottom-right tip of the UK flag, level with the baseline of "IN THE UK" */
 .tm-mark { left: 94.5%; top: auto; bottom: 10.4%; width: 6%; min-width: 10px; }
 /* TM: smaller, tucked under the pointed ends of the UK flag's red and navy stripes */
-.tm-mark { left: 87.5%; bottom: 7.6%; width: 4%; min-width: 9px; }
+.tm-mark { left: 87%; bottom: 5.9%; width: 5%; min-width: 11px; }
